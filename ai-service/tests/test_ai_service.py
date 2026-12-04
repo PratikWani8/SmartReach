@@ -1,10 +1,10 @@
+# Tests for the AI service endpoints and model training.
 from fastapi.testclient import TestClient
 from app.main import app
 from app.models.demand_model import train_and_save_demand_model
 from app.models.spoilage_model import train_and_save_spoilage_model
 
 client = TestClient(app)
-
 
 def test_health_and_model_training():
     _, d_meta = train_and_save_demand_model()
