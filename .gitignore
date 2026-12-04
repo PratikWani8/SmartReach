@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+**/node_modules/
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+frontend/dist/
+backend/dist/
+*.tsbuildinfo
+
+# Environment files
+.env
+**/.env
+!.env.example
+
+# Logs and temp
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+coverage/
+.pytest_cache/
