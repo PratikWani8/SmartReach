@@ -1,0 +1,11 @@
+{
+  "model_version": "smartreach-demand-xgb-v1.0",
+  "dataset": "datasets/agri_market_demand.csv (demonstration seasonal supply dataset)",
+  "train_rows": 1440,
+  "test_rows": 360,
+  "metrics": {
+    "mae": 46.526,
+    "rmse": 59.815,
+    "r2": 0.9715
+  }
+}
